@@ -1,0 +1,3 @@
+# Descomentar y configurar con tu token de GitHub para publicar
+# //npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
+# @tuempresa:registry=https://npm.pkg.github.com
